@@ -1,0 +1,2 @@
+# leitor-especificacoes-de-pc
+
